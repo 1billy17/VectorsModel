@@ -1,0 +1,14 @@
+/Users/feitanportor/dev/C#/VectorsModel/VectorsModel/bin/Debug/net8.0/VectorsModel
+/Users/feitanportor/dev/C#/VectorsModel/VectorsModel/bin/Debug/net8.0/VectorsModel.deps.json
+/Users/feitanportor/dev/C#/VectorsModel/VectorsModel/bin/Debug/net8.0/VectorsModel.runtimeconfig.json
+/Users/feitanportor/dev/C#/VectorsModel/VectorsModel/bin/Debug/net8.0/VectorsModel.dll
+/Users/feitanportor/dev/C#/VectorsModel/VectorsModel/bin/Debug/net8.0/VectorsModel.pdb
+/Users/feitanportor/dev/C#/VectorsModel/VectorsModel/obj/Debug/net8.0/VectorsModel.GeneratedMSBuildEditorConfig.editorconfig
+/Users/feitanportor/dev/C#/VectorsModel/VectorsModel/obj/Debug/net8.0/VectorsModel.AssemblyInfoInputs.cache
+/Users/feitanportor/dev/C#/VectorsModel/VectorsModel/obj/Debug/net8.0/VectorsModel.AssemblyInfo.cs
+/Users/feitanportor/dev/C#/VectorsModel/VectorsModel/obj/Debug/net8.0/VectorsModel.csproj.CoreCompileInputs.cache
+/Users/feitanportor/dev/C#/VectorsModel/VectorsModel/obj/Debug/net8.0/VectorsModel.dll
+/Users/feitanportor/dev/C#/VectorsModel/VectorsModel/obj/Debug/net8.0/refint/VectorsModel.dll
+/Users/feitanportor/dev/C#/VectorsModel/VectorsModel/obj/Debug/net8.0/VectorsModel.pdb
+/Users/feitanportor/dev/C#/VectorsModel/VectorsModel/obj/Debug/net8.0/VectorsModel.genruntimeconfig.cache
+/Users/feitanportor/dev/C#/VectorsModel/VectorsModel/obj/Debug/net8.0/ref/VectorsModel.dll
